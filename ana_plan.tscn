@@ -1,0 +1,550 @@
+[gd_scene load_steps=60 format=3 uid="uid://b606wshgb72ty"]
+
+[ext_resource type="Texture2D" uid="uid://b1da1hbbfm0e" path="res://gökyüzüü.png" id="1_i61yv"]
+[ext_resource type="Script" uid="uid://prifmhptqlxc" path="res://ana_plan.gd" id="1_ymf5n"]
+[ext_resource type="Texture2D" uid="uid://bd125n10fcha6" path="res://gökyüzüalt.png" id="2_8pi78"]
+[ext_resource type="Texture2D" uid="uid://dub54ca03tpkk" path="res://çimenüst.png" id="3_ymf5n"]
+[ext_resource type="Texture2D" uid="uid://emdggub2wx4l" path="res://çimenalttt.png" id="4_mdh8w"]
+[ext_resource type="Script" uid="uid://chx0cc4vijqk2" path="res://üstkarakter.gd" id="5_jrno2"]
+[ext_resource type="Texture2D" uid="uid://dx8sollbte7i4" path="res://animasyon/layer 1.png" id="6_7fy2y"]
+[ext_resource type="Texture2D" uid="uid://dywu4s7s4lhne" path="res://animasyon/Layer 2.png" id="7_ne15q"]
+[ext_resource type="Texture2D" uid="uid://cs1nvr2x4r3au" path="res://animasyon/Layer 3.png" id="8_6jtqe"]
+[ext_resource type="Texture2D" uid="uid://bqt8u0g1e8n1b" path="res://animasyon/Layer 4.png" id="9_vhgwg"]
+[ext_resource type="Texture2D" uid="uid://cmcvf7rhk8m3w" path="res://animasyon/Layer 5.png" id="10_rn5nr"]
+[ext_resource type="Texture2D" uid="uid://dy7olwavkeu3" path="res://animasyon/Layer 6.png" id="11_nkotj"]
+[ext_resource type="Texture2D" uid="uid://co60kg8aaios6" path="res://animasyon/Layer 7.png" id="12_ly368"]
+[ext_resource type="Texture2D" uid="uid://dvlxtouhc6mx7" path="res://animasyon/Layer 8.png" id="13_ov03c"]
+[ext_resource type="Texture2D" uid="uid://4ok7ymu4j3j3" path="res://animasyon/Layer 9.png" id="14_ydw88"]
+[ext_resource type="Texture2D" uid="uid://dpn1if710rxln" path="res://animasyon/Layer 10.png" id="15_j5poa"]
+[ext_resource type="Texture2D" uid="uid://f6ceyhadmyek" path="res://animasyon/Layer 11.png" id="16_lg4oq"]
+[ext_resource type="Texture2D" uid="uid://bda2c3vj4dg01" path="res://animasyon/Layer 12.png" id="17_nsjpi"]
+[ext_resource type="Script" uid="uid://dricx5r284eue" path="res://altkarakter.gd" id="18_8pi78"]
+[ext_resource type="Texture2D" uid="uid://bohdl8rp71mmg" path="res://kaya-removebg-preview.png" id="19_mdh8w"]
+[ext_resource type="Texture2D" uid="uid://ddnyyxsbbypeh" path="res://kuşş-removebg-preview.png" id="20_jrno2"]
+[ext_resource type="Script" uid="uid://dv566mnvm4hqs" path="res://kaya_engeli_1.gd" id="20_nsjpi"]
+[ext_resource type="Script" uid="uid://cdanu80vluvg7" path="res://kaya_engeli_2.gd" id="22_ce0e5"]
+[ext_resource type="Script" uid="uid://dlw218qvty0iq" path="res://kaya_engeli_3.gd" id="23_0nwbp"]
+[ext_resource type="Script" uid="uid://bw0vj86c1e13w" path="res://kaya_engeli_4.gd" id="24_ntkeo"]
+[ext_resource type="Script" uid="uid://djmiksjtswnhr" path="res://kaya_engeli_5.gd" id="25_0reew"]
+[ext_resource type="Script" uid="uid://rwf1r5jier88" path="res://kaya_engeli_6.gd" id="26_83kib"]
+[ext_resource type="Script" uid="uid://bo15iu2wifmfe" path="res://kuş_engeli_1.gd" id="27_f3ft0"]
+[ext_resource type="Script" uid="uid://d1mi5b7iyijcj" path="res://kuş_engeli_2.gd" id="29_v643e"]
+[ext_resource type="Script" uid="uid://bgy56uvd3ktlg" path="res://kuş_engeli_3.gd" id="30_ijwbe"]
+[ext_resource type="Script" uid="uid://ckk2j0jmq2jev" path="res://kuş_engeli_4.gd" id="31_7eus5"]
+[ext_resource type="Script" uid="uid://dfm60is52qb20" path="res://kuş_engeli_5.gd" id="32_fcq1a"]
+[ext_resource type="Script" uid="uid://dvw31wbvcrjli" path="res://kuş_engeli_6.gd" id="33_l2gry"]
+[ext_resource type="Script" uid="uid://b8n6v7akkmoab" path="res://cameraaaa.gd" id="34_0nwbp"]
+[ext_resource type="Texture2D" uid="uid://dj7mdhk7ls6d" path="res://icon.svg" id="35_ntkeo"]
+[ext_resource type="Script" uid="uid://cjmslxwq2an35" path="res://player_1_health_bar.gd" id="36_0reew"]
+[ext_resource type="Script" uid="uid://dcq6n05t3nb5d" path="res://player_2_health_bar.gd" id="37_83kib"]
+[ext_resource type="Texture2D" uid="uid://1yx7mn07747q" path="res://kupa-removebg-preview.png" id="38_83kib"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ce0e5"]
+size = Vector2(4120.001, 40.00002)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jrno2"]
+size = Vector2(486, 650)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nwbp"]
+size = Vector2(4112, 56)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f3ft0"]
+size = Vector2(100, 568)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ntkeo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_vhgwg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7fy2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ne15q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6jtqe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vhgwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_rn5nr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nkotj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ly368")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ov03c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ov03c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ydw88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j5poa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lg4oq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_nsjpi")
+}],
+"loop": true,
+"name": &"walk_1",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0reew"]
+size = Vector2(70, 100.5)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ymf5n"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_7fy2y")
+}, {
+"duration": 1.0,
+"texture": null
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ne15q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6jtqe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vhgwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_rn5nr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nkotj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ly368")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ov03c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ydw88")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j5poa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lg4oq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_nsjpi")
+}],
+"loop": true,
+"name": &"Walk",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_vhgwg")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mdh8w"]
+size = Vector2(72, 95.5)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jrno2"]
+radius = 40.0
+height = 96.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_7fy2y"]
+radius = 31.9729
+height = 95.9187
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ne15q"]
+radius = 40.0
+height = 96.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6jtqe"]
+radius = 32.0
+height = 111.999756
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vhgwg"]
+radius = 32.0
+height = 111.93921
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_rn5nr"]
+radius = 32.0
+height = 80.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nkotj"]
+radius = 48.64731
+height = 146.13336
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ly368"]
+radius = 48.600906
+height = 160.7793
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ov03c"]
+radius = 48.0
+height = 194.06836
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ydw88"]
+radius = 48.0
+height = 192.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_j5poa"]
+radius = 56.0
+height = 176.30347
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_lg4oq"]
+radius = 48.0
+height = 208.0044
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_83kib"]
+size = Vector2(8, 0)
+
+[node name="ANA PLAN" type="Node2D"]
+script = ExtResource("1_ymf5n")
+
+[node name="üst|gökyüzü" type="CanvasLayer" parent="."]
+layer = -21
+
+[node name="Sprite2D" type="Sprite2D" parent="üst|gökyüzü"]
+position = Vector2(1471.9999, 184.00002)
+scale = Vector2(5.016471, 0.6287478)
+texture = ExtResource("1_i61yv")
+
+[node name="alt_gökyüzü" type="CanvasLayer" parent="."]
+layer = -21
+
+[node name="Sprite2D" type="Sprite2D" parent="alt_gökyüzü"]
+position = Vector2(1544, 496)
+scale = Vector2(5.025882, 0.56261027)
+texture = ExtResource("2_8pi78")
+
+[node name="üstçimen" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="üstçimen"]
+position = Vector2(1564.0001, 284)
+scale = Vector2(0.99999976, 0.9999996)
+shape = SubResource("RectangleShape2D_ce0e5")
+
+[node name="Sprite2D" type="Sprite2D" parent="üstçimen"]
+position = Vector2(1756.0002, 280)
+scale = Vector2(13.954023, 0.500896)
+texture = ExtResource("3_ymf5n")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="üstçimen"]
+position = Vector2(-256, 328)
+shape = SubResource("RectangleShape2D_jrno2")
+
+[node name="altçimen" type="StaticBody2D" parent="."]
+position = Vector2(6, 7)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="altçimen"]
+position = Vector2(1562, 397)
+shape = SubResource("RectangleShape2D_0nwbp")
+
+[node name="Sprite2D" type="Sprite2D" parent="altçimen"]
+position = Vector2(1754, 409)
+scale = Vector2(13.931032, 0.54749095)
+texture = ExtResource("4_mdh8w")
+
+[node name="kupa" type="Sprite2D" parent="altçimen"]
+position = Vector2(3434, 281)
+texture = ExtResource("38_83kib")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="altçimen"]
+position = Vector2(3642, 341)
+shape = SubResource("RectangleShape2D_f3ft0")
+
+[node name="Player1" type="CharacterBody2D" parent="."]
+script = ExtResource("5_jrno2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player1"]
+position = Vector2(80, 208)
+sprite_frames = SubResource("SpriteFrames_ntkeo")
+autoplay = "walk_1"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player1"]
+position = Vector2(80, 208)
+shape = SubResource("RectangleShape2D_0reew")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player1"]
+
+[node name="Player2" type="CharacterBody2D" parent="."]
+position = Vector2(2, 5)
+script = ExtResource("18_8pi78")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player2"]
+position = Vector2(78, 482.99997)
+rotation = -0.018078333
+scale = Vector2(0.9366377, 0.9444444)
+sprite_frames = SubResource("SpriteFrames_ymf5n")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player2"]
+position = Vector2(86, 483)
+shape = SubResource("RectangleShape2D_mdh8w")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Player2"]
+
+[node name="engeller" type="Node2D" parent="."]
+
+[node name="kaya engeli1" type="StaticBody2D" parent="engeller"]
+script = ExtResource("20_nsjpi")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kaya engeli1"]
+position = Vector2(574.37494, 237.875)
+scale = Vector2(0.14756738, 0.18730406)
+texture = ExtResource("19_mdh8w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kaya engeli1"]
+position = Vector2(583.99994, 263.99997)
+rotation = -1.4967355
+shape = SubResource("CapsuleShape2D_jrno2")
+
+[node name="kaya engeli2" type="StaticBody2D" parent="engeller"]
+script = ExtResource("22_ce0e5")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kaya engeli2"]
+position = Vector2(1346.8125, 235.9375)
+scale = Vector2(0.13012189, 0.17515667)
+texture = ExtResource("19_mdh8w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kaya engeli2"]
+position = Vector2(1360, 264)
+rotation = -1.5295826
+shape = SubResource("CapsuleShape2D_7fy2y")
+
+[node name="kaya engeli3" type="StaticBody2D" parent="engeller"]
+script = ExtResource("23_0nwbp")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kaya engeli3"]
+position = Vector2(2288, 240)
+scale = Vector2(0.14756711, 0.14968657)
+texture = ExtResource("19_mdh8w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kaya engeli3"]
+position = Vector2(2297, 272)
+rotation = -1.5082523
+shape = SubResource("CapsuleShape2D_ne15q")
+
+[node name="kaya engeli4" type="StaticBody2D" parent="engeller"]
+script = ExtResource("24_ntkeo")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kaya engeli4"]
+position = Vector2(888, 464)
+scale = Vector2(0.15172856, 0.19905956)
+texture = ExtResource("19_mdh8w")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kaya engeli4"]
+position = Vector2(903.99994, 456)
+rotation = -1.569255
+shape = SubResource("CapsuleShape2D_6jtqe")
+
+[node name="kaya engeli5" type="StaticBody2D" parent="engeller"]
+script = ExtResource("25_0reew")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kaya engeli5"]
+position = Vector2(1373.625, 456.125)
+scale = Vector2(0.15781051, 0.14968652)
+texture = ExtResource("19_mdh8w")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kaya engeli5"]
+position = Vector2(1383.9999, 440)
+rotation = 1.5378982
+shape = SubResource("CapsuleShape2D_vhgwg")
+
+[node name="kaya engeli6" type="StaticBody2D" parent="engeller"]
+position = Vector2(8, 0)
+script = ExtResource("26_83kib")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kaya engeli6"]
+position = Vector2(2088, 456)
+scale = Vector2(0.13220212, 0.19984335)
+texture = ExtResource("19_mdh8w")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kaya engeli6"]
+position = Vector2(2103.9998, 440)
+rotation = 1.4292554
+shape = SubResource("CapsuleShape2D_rn5nr")
+
+[node name="kuş engeli1" type="StaticBody2D" parent="engeller"]
+script = ExtResource("27_f3ft0")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kuş engeli1"]
+position = Vector2(1176, 48)
+texture = ExtResource("20_jrno2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kuş engeli1"]
+position = Vector2(1168, 40)
+rotation = -1.4303131
+shape = SubResource("CapsuleShape2D_nkotj")
+
+[node name="kuş engeli2" type="StaticBody2D" parent="engeller"]
+position = Vector2(0, 8)
+script = ExtResource("29_v643e")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kuş engeli2"]
+position = Vector2(1800, 24)
+texture = ExtResource("20_jrno2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kuş engeli2"]
+position = Vector2(1784.0001, 40)
+rotation = 1.6857885
+shape = SubResource("CapsuleShape2D_ly368")
+
+[node name="kuş engeli3" type="StaticBody2D" parent="engeller"]
+script = ExtResource("30_ijwbe")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kuş engeli3"]
+position = Vector2(2664, 48)
+texture = ExtResource("20_jrno2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kuş engeli3"]
+position = Vector2(2656.0002, 47.99997)
+rotation = -1.658797
+shape = SubResource("CapsuleShape2D_ov03c")
+
+[node name="kuş engeli4" type="StaticBody2D" parent="engeller"]
+position = Vector2(0, 8)
+script = ExtResource("31_7eus5")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kuş engeli4"]
+position = Vector2(1776, 592)
+texture = ExtResource("20_jrno2")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kuş engeli4"]
+position = Vector2(1136, 592.00006)
+rotation = -1.5906148
+shape = SubResource("CapsuleShape2D_ydw88")
+
+[node name="kuş engeli5" type="StaticBody2D" parent="engeller"]
+position = Vector2(0, 8)
+script = ExtResource("32_fcq1a")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kuş engeli5"]
+position = Vector2(2856, 608)
+texture = ExtResource("20_jrno2")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kuş engeli5"]
+position = Vector2(1760.0001, 600.00006)
+rotation = -1.5493048
+shape = SubResource("CapsuleShape2D_j5poa")
+
+[node name="kuş engeli6" type="StaticBody2D" parent="engeller"]
+position = Vector2(0, 16)
+script = ExtResource("33_l2gry")
+
+[node name="Sprite2D" type="Sprite2D" parent="engeller/kuş engeli6"]
+position = Vector2(1128, 592)
+texture = ExtResource("20_jrno2")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="engeller/kuş engeli6"]
+position = Vector2(2855.9998, 591.99994)
+rotation = -1.5710807
+shape = SubResource("CapsuleShape2D_lg4oq")
+
+[node name="cameraaaa" type="CharacterBody2D" parent="."]
+script = ExtResource("34_0nwbp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="cameraaaa"]
+position = Vector2(-252, 328)
+shape = SubResource("RectangleShape2D_83kib")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="cameraaaa"]
+layer = -4
+
+[node name="Sprite2D" type="Sprite2D" parent="cameraaaa/CanvasLayer"]
+position = Vector2(-288, 336)
+scale = Vector2(0.1875, 0.25000006)
+texture = ExtResource("35_ntkeo")
+
+[node name="Camera2D" type="Camera2D" parent="cameraaaa"]
+position = Vector2(-256, 328)
+
+[node name="(UI)" type="CanvasLayer" parent="."]
+
+[node name="HealthBarsContainer" type="Control" parent="(UI)"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 60.0
+offset_bottom = 60.0
+
+[node name="player1_health_bar" type="Control" parent="(UI)/HealthBarsContainer"]
+layout_mode = 1
+anchor_left = 0.2
+anchor_top = 0.70000005
+anchor_right = 0.2
+anchor_bottom = 0.70000005
+offset_left = -20.0
+offset_top = -24.000002
+offset_right = 20.0
+offset_bottom = 15.999998
+script = ExtResource("36_0reew")
+
+[node name="Label" type="Label" parent="(UI)/HealthBarsContainer/player1_health_bar"]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 20.0
+offset_right = 52.0
+offset_bottom = 43.0
+
+[node name="ProgressBar" type="ProgressBar" parent="(UI)/HealthBarsContainer/player1_health_bar"]
+layout_mode = 0
+offset_left = -4.0
+offset_top = 12.0
+offset_right = 71.0
+offset_bottom = 39.0
+
+[node name="player2_health_bar" type="Control" parent="(UI)/HealthBarsContainer"]
+anchors_preset = 0
+offset_left = -4.0
+offset_top = 556.0
+offset_right = 36.0
+offset_bottom = 596.0
+script = ExtResource("37_83kib")
+
+[node name="Label" type="Label" parent="(UI)/HealthBarsContainer/player2_health_bar"]
+modulate = Color(0.99570733, 0, 0.17389566, 1)
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.2
+anchor_right = 1.2
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 32.0
+offset_bottom = 23.0
+
+[node name="ProgressBar" type="ProgressBar" parent="(UI)/HealthBarsContainer/player2_health_bar"]
+layout_mode = 1
+anchors_preset = -1
+anchor_bottom = 0.3
+offset_left = -8.0
+offset_top = -16.0
+offset_right = 120.0
+offset_bottom = 4.0
